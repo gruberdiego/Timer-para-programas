@@ -1,0 +1,5 @@
+{
+  "name": "Tela para controle de timer de culto/programa",
+  "description": "A sequential timer application that allows users to define multiple timed segments. When started, the timer progresses through each segment one after another, providing a clear visual countdown for each part.",
+  "requestFramePermissions": []
+}
